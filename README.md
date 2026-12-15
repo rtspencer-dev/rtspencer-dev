@@ -17,10 +17,6 @@ I'm a first year student at UVA studying Commerce and Data Science.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>&nbsp;
 </p>
 
-## GitHub Stats
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rtspencer-dev&theme=default" alt="GitHub Streak" />
-
 ## Contact Me
 
 - See my portfolio at [rtspencer.com](https://rtspencer.com)
