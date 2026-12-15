@@ -1,9 +1,7 @@
 # Hello 👋, I'm Ryan Spencer
 ### Aspiring Data Scientist & Business Professional
 
-As a senior in high school, my goal is to pursue the intersection of Data Science and Business. I enjoy working with data and exploring how technology can solve different problems.
-
-I'm always open to learning new technologies and contributing to meaningful projects.
+I'm a first year student at UVA studying Commerce and Data Science.
 
 ## Skills
 
